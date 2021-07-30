@@ -24,6 +24,7 @@ Optional. Default value: all (gets all comments in the specified page)
 Optional. Default value: 1(searches in 1st page)
 
 # NOTE THAT ANYTHING MAY CHANGE WITH OR WITHOUT ANY WARNING.
+### to get some warnings, go here #7
 Recommended light usage only. Note that it's slow.
 
 
