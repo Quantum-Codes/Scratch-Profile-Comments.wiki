@@ -14,7 +14,7 @@ res = res.json()
 print(res)
 
 ```
-Link: https://scratch-profile-comments.sid72020123.repl.co/comments/?username={username here}&limit={limit here}&page={page no. Here}
+Link: https://scratch-profile-comments.sid72020123.repl.co/comments/?username=:username&limit=:limit&page=:page
 ## The link has 3 arguements
 ### username
 Mandatory. No default value. Input Scratch username
