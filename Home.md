@@ -5,7 +5,7 @@ Developers: [@Quantum-Codes](https://github.com/Quantum-Codes/)(on github) and [
 # API is almost complete.
 
 # How to request API:
-Be patient. This API might take 5 secs to load as it has to process much data before sending... and hosted on replit
+Be patient. This API might take 5 secs to load as it has to process much data before sending... and hosted on replit.
 This is a REST API. Data is gathered by webscraping the Scratch site-api.
 ```python
 import requests
