@@ -19,11 +19,11 @@ Link: https://scratch-profile-comments.sid72020123.repl.co/comments/?username={u
 ### username
 Mandatory. No default value. Input Scratch username
 ### limit 
-Optional. Default value 0 (gets 1st comment)
+Optional. Default value: all (gets all comments in the specified page)
 ### page
-Optional. Default value 1(searches in 1st page)
+Optional. Default value: 1(searches in 1st page)
 
-# NOTE THAT THIS IS STILL IN DEVELOPMENT AND ANYTHING MAY CHANGE WITHOUT ANY WARNING.
-Not recommended to use now
+# NOTE THAT ANYTHING MAY CHANGE WITH OR WITHOUT ANY WARNING.
+Recommended light usage only. Note that it's slow.
 
 
