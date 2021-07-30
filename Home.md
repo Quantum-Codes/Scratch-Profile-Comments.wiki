@@ -15,6 +15,7 @@ print(res)
 
 ```
 Link: https://scratch-profile-comments.sid72020123.repl.co/comments/?username=:username&limit=:limit&page=:page
+Responses: https://github.com/Quantum-Codes/Scratch-Profile-Comments/wiki/Responses (page 2 of wiki)
 ## The link has 3 arguements
 ### username
 Mandatory. No default value. Input Scratch username
