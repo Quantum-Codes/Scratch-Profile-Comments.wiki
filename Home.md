@@ -2,7 +2,6 @@ Welcome to the Scratch-Profile-comments-API wiki!
 Developers: [@Quantum-Codes](https://github.com/Quantum-Codes/)(on github) and [@Sid72020123](https://github.com/Sid72020123)(on github)
 
 
-# API is almost complete.
 
 # How to request API:
 Be patient. This API might take 5 secs to load as it has to process much data before sending... and hosted on replit.
